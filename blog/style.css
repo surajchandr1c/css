@@ -1,0 +1,152 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+
+.container{
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to top, #cfd9df 0%, #e2ebf0 100%);
+
+}
+
+.main_head{
+    text-align: center;
+    max-width: 500px;
+    
+}
+
+h2{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 200;
+    color: rgb(70, 61, 61);
+    padding: 10px;
+
+}
+
+.main_para{
+    color: rgb(33, 23, 23);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-bottom: 25px;
+   
+}
+
+.main_container{
+    display: grid;
+    gap: 20px;
+    row-gap: 30px;
+    grid-template-columns: repeat(4, 1fr);
+
+}
+
+@media (max-width: 650px) {
+    .main_container{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+@media (min-width: 650px) {
+    .main_container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 950px) {
+    .main_container{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1250px) {
+    .main_container{
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+
+.card_box{
+    box-shadow: 2px 2px 2px black;
+    border-radius: 10px;
+    max-width: 290px; 
+    height: 340px; 
+}
+
+.card_box:hover{
+    transform: scale(1.1);
+    transition: 0.001ms;
+    box-shadow: 0px 3px 2px black;
+}
+
+#img{
+    overflow: hidden;
+    width: 290px;
+    height: 150px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+
+}
+
+.image{
+    text-align: start;
+    margin-left: 5px;
+    margin-top: 20px;
+   
+
+}
+ 
+h3{
+   color: blue;
+
+}
+
+.img_para{
+    margin-top: 10px;
+
+}
+
+
+.footer{
+    margin-left: 5px;
+    display: flex;
+    overflow: hidden;
+    margin-top: 20px;
+
+}
+
+.footer_img{
+    height: 20px;
+    margin-top: 10px;
+
+}
+
+span{
+    margin-left: 5px;
+}
+
+button{
+    margin-left: 30px;
+    width: 100px;
+    background-color: rgb(61, 57, 79);
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 
+    'Trebuchet MS', sans-serif;
+}
+
+button:hover{
+    transform: scale(1.1);
+    transition: 0.001ms;
+    border-radius: 5px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
